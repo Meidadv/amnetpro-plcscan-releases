@@ -1,15 +1,15 @@
 <p align="center"><img src="logo.png" width="160" alt="AMNETPRO"></p>
 
-# AMNETPRO RSLogixScan
+# AMNETPRO PLCScan
 
-Allen-Bradley ControlLogix / CompactLogix tag scanner. RSLogixScan finds Logix controllers on the
+Allen-Bradley ControlLogix / CompactLogix tag scanner. PLCScan finds Logix controllers on the
 network, uploads their tag lists and data types (UDTs), reads every value and makes a tag list. It also
 listens passively on a mirror port, to show which tags the existing HMI or SCADA reads and writes.
-RSLogixScan only reads: writing to a controller is disabled in the program.
+PLCScan only reads: writing to a controller is disabled in the program.
 
 ## Download
 
-Get the latest **AMNETPRO-RSLogixScan-Setup.exe** from the [Releases](../../releases/latest) page and run it.
+Get the latest **AMNETPRO-PLCScan-Setup.exe** from the [Releases](../../releases/latest) page and run it.
 
 Requirements:
 - Windows 10 or 11, 64-bit.
@@ -34,4 +34,4 @@ This repository only hosts the installer. The software is proprietary; using it 
 license shown during installation (LICENSE.txt in the installation folder). The source code is not published.
 
 Allen-Bradley, ControlLogix, CompactLogix, RSLogix and Studio 5000 are trademarks of Rockwell Automation.
-RSLogixScan is not made or endorsed by Rockwell Automation.
+PLCScan is not made or endorsed by Rockwell Automation.
